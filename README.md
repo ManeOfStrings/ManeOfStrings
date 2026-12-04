@@ -1,4 +1,4 @@
-# Hi, I'm unknown101-cmd 👋
+# Hi, I'm Samuel Binoy 👋
 
 I build web applications with a focus on practical, easy-to-use experiences. I’m currently working on **CoachFlow**, a workout tracker, and exploring projects with React and Node.js.
 
