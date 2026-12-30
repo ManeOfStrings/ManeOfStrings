@@ -4,8 +4,8 @@ I build web applications with a focus on practical, easy-to-use experiences. I�
 
 ## What I’m working on
 
-- [**CoachFlow**](https://github.com/unknown101-cmd/coachflow-workout-app) — a workout tracker for planning training and tracking progress.
-- [**AURA**](https://github.com/unknown101-cmd/AURA) — a project in progress.
+- [**CoachFlow**](https://github.com/ManeOfStrings/coachflow-workout-app) — a workout tracker for planning training and tracking progress.
+- [**Elcivilo**](https://github.com/ManeOfStrings/Elcivilo-Civil-Engineering-Portal.git) — a learning platform for civilengineers
 
 ## Tech I use
 
